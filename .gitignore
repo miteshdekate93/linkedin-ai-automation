@@ -1,2 +1,7 @@
 .env
 *.secret
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
